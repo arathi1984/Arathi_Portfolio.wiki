@@ -134,7 +134,7 @@ Design approach: Use short screens, task-based language, realistic interface exa
 
 **Arathi Raghavendra**
 
-*Email: [Arathi Raghavendra](mailto:arathorao.bt@gmail.com)*
+*Email: (mailto:arathorao.bt@gmail.com)*
 
 *LinkedIn Profile:(https://www.linkedin.com/in/arathi-raghavendra-56b74010/)*
 
