@@ -1,4 +1,4 @@
-Disclaimer: Spran EHR is a fictional electronic health record platform created solely to demonstrate technical writing, UX documentation, and instructional design skills. All product names, workflows, data, and scenarios are fictional.
+Disclaimer: Spran E-HR is a fictional electronic health record platform created solely to demonstrate technical writing, UX documentation, and instructional design skills. All product names, workflows, data, and scenarios are fictional.
 
 # ARATHI RAGHAVENDRA
 Technical Writer | UX Documentation | Instructional Design Specialist
@@ -32,11 +32,11 @@ This portfolio demonstrates the ability to plan, structure, write, review, and p
 
 ## Sample 1: Product User Guide
 
-### Spran EHR: Register a New Patient
+### Spran E-HR: Register a New Patient
 
 Audience: Front-desk and clinical administration users.
 
-Purpose: Use this procedure to create/register a new patient record in the portal when the patient does not already exist in Spran EHR.
+Purpose: Use this procedure to create/register a new patient record in the portal when the patient does not already exist in Spran E-HR.
 
 ### Before you begin: 
 
@@ -52,10 +52,10 @@ Procedure:
 
 *Tip: Search for an existing patient before creating a new record. This helps prevent duplicate records.*
 
-Expected result: Spran EHR creates the patient record and displays the patient's profile page.
+Expected result: Spran E-HR creates the patient record and displays the patient's profile page.
 
 ## Sample 2: Installation & Configuration Guide
-### Spran EHR Desktop Client: Initial Setup
+### Spran E-HR Desktop Client: Initial Setup
 
 Audience: IT administrators, application support teams
 
@@ -76,7 +76,7 @@ Audience: IT administrators, application support teams
 
 ## Sample 3: Troubleshooting Guide
 
-### Unable to Sign In to Spran EHR Portal
+### Unable to Sign In to Spran E-HR Portal
 
 | Issue | Possible Cause | Resolution
 --- | --- | --- |
@@ -86,7 +86,7 @@ Account Locked | Multiple failed attempts | Contact administrator |
 Login succeeds, but page doesn't load | Server/browser issue | Clear cache/session |
 
 ## Sample 4: Release Notes
-### Spran EHR — Release 5.1
+### Spran E-HR — Release 5.1
 Release date: August 2026
 
 What's new:
