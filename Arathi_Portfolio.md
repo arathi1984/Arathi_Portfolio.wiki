@@ -2,7 +2,7 @@
 Technical Writer | UX Documentation | Instructional Design Specialist
 
 ## Professional Portfolio
-Healthcare Software | User & Developer Documentation | Markdown | GitHub | Structured Content | Madcap Flare
+Healthcare Software | User & Developer Documentation | Markdown | GitHub | Structured Content | Madcap Flare | Articulate Rise 360 | AI-driven Content Authoring
 
 ## Professional Profile
 
@@ -30,7 +30,7 @@ This portfolio demonstrates the ability to plan, structure, write, review, and p
 
 ## Sample 1: Product User Guide
 
-### Spran EHR: Register a New patient
+### Spran EHR: Register a New Patient
 
 Audience: Front-desk and clinical administration users.
 
@@ -76,12 +76,12 @@ Audience: IT administrators, application support teams
 
 ### Unable to Sign In to Spran EHR Portal
 
-1. Verify your username: Confirm that you are using the assigned username and check for accidental spaces or incorrect casing.
-1. Check the environment: Confirm that the application is connected to the correct environment/server. If other users have the same issue, contact the application administrator.
-1. Reset your password: Use the organisation's password-reset process. Do not send your password to support personnel.
-1. If the issue persists: Record the exact error message, time, application version, and steps that led to the problem. Provide these details to support.
+1. **Verify your username**: Confirm that you are using the assigned username and check for accidental spaces or incorrect casing.
+1. **Check the environment**: Confirm that the application is connected to the correct environment/server. If other users have the same issue, contact the application administrator.
+1. **Reset your password**: Use the organisation's password-reset process. Do not send your password to support personnel.
+1. **If the issue persists**: Record the exact error message, time, application version, and steps that led to the problem. Provide these details to support.
 
-## Sample 4 — Release Notes
+## Sample 4: Release Notes
 ### Spran EHR — Release 5.1
 Release date: August 2026
 
