@@ -78,10 +78,12 @@ Audience: IT administrators, application support teams
 
 ### Unable to Sign In to Spran EHR Portal
 
-1. **Verify your username**: Confirm that you are using the assigned username and check for accidental spaces or incorrect casing.
-1. **Check the environment**: Confirm that the application is connected to the correct environment/server. If other users have the same issue, contact the application administrator.
-1. **Reset your password**: Use the organisation's password-reset process. Do not send your password to support personnel.
-1. **If the issue persists**: Record the exact error message, time, application version, and steps that led to the problem. Provide these details to support.
+| Issue | Possible Cause | Resolution
+--- | --- | --- |
+Invalid Username/Password | Invalid Credentials | Verify Credentials |
+Server Unavailable | Wrong environment | Verify server |
+Account Locked | Multiple failed attempts | Contact administrator |
+Login succeeds, but page doesn't load | Server/browser issue | Clear cache/session |
 
 ## Sample 4: Release Notes
 ### Spran EHR — Release 5.1
