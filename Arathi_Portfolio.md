@@ -1,3 +1,5 @@
+Disclaimer: Spran EHR is a fictional electronic health record platform created solely to demonstrate technical writing, UX documentation, and instructional design skills. All product names, workflows, data, and scenarios are fictional.
+
 # ARATHI RAGHAVENDRA
 Technical Writer | UX Documentation | Instructional Design Specialist
 
@@ -22,7 +24,7 @@ This portfolio demonstrates the ability to plan, structure, write, review, and p
 1. Editing, consistency, terminology, and usability
 
 ## Skills & Tools
-1. Technical Writing — User guides, online help, installation/configuration guides, troubleshooting, Assessments, Release notes
+1. Technical Writing — User guides, online help, installation/configuration guides, troubleshooting, Release notes
 1. Developer Documentation — Setup instructions, configuration, examples, prerequisites, error handling
 1. UX Content — Task flows, UI terminology, error messages
 1. Instructional Design — Learning objectives, module structure, screen text, interactions, knowledge checks
@@ -90,7 +92,7 @@ What's new:
 * Administrators can configure session timeout settings.
 
 Improvements:
-* Improved toast messages of icons on the UI for clarity.
+* Improved UI toast messages to provide clearer feedback for user actions.
 * Faster loading for large patient searches.
 
 Resolved issues:
@@ -116,7 +118,7 @@ User goal: Add a patient quickly and confidently without creating duplicate reco
 
 ## Sample 6: Instructional Design
 ### Module Learning — Register a New Patient
-Learning objective: After completing this module, You will be able to create a patient record and identify practices that help avoid duplicate records.
+Learning objective: After completing this module, you will be able to create a patient record and identify practices that help avoid duplicate records.
 
 #### Module flow:
 1. Why accurate registration matters
