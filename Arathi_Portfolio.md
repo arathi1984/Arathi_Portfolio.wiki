@@ -4,7 +4,7 @@ Disclaimer: Spran E-HR is a fictional electronic health record platform created 
 Technical Writer | UX Documentation | Instructional Design Specialist
 
 ## Professional Portfolio
-Healthcare Software | User & Developer Documentation | Markdown | GitHub | Structured Content | Madcap Flare | Articulate Rise 360 | AI-driven Content Authoring
+Healthcare Software | User & Developer Documentation | Markdown | GitHub | Structured Authoring| Madcap Flare | DITA XML| Articulate Rise 360 | AI-driven Content Authoring | 
 
 ## Professional Profile
 
@@ -21,6 +21,7 @@ This portfolio demonstrates the ability to plan, structure, write, review, and p
 1. SME/developer collaboration
 1. Instructional design and learning content
 1. Markdown and GitHub documentation workflows
+1. Single-source authoring using DITA XML
 1. Editing, consistency, terminology, and usability
 
 ## Skills & Tools
@@ -28,7 +29,7 @@ This portfolio demonstrates the ability to plan, structure, write, review, and p
 1. Developer Documentation — Setup instructions, configuration, examples, prerequisites, error handling
 1. UX Content — Task flows, UI terminology, error messages
 1. Instructional Design — Learning objectives, module structure, screen text, interactions, knowledge checks
-1. Tools — Markdown, GitHub/GitHub Wiki, VS Code, Articulate Rise 360, MadCap Flare and office productivity tools
+1. Tools — Markdown, GitHub/GitHub Wiki, DITA XML, VS Code, Articulate Rise 360, MadCap Flare and office productivity tools
 
 ## Sample 1: Product User Guide
 
