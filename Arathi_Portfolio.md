@@ -4,7 +4,7 @@ Disclaimer: Spran E-HR is a fictional electronic health record platform created 
 Technical Writer | UX Documentation | Instructional Design Specialist
 
 ## Professional Portfolio
-Healthcare Software | User & Developer Documentation | Markdown | GitHub | Structured Authoring| Madcap Flare | DITA XML| Articulate Rise 360 | AI-driven Content Authoring | 
+Healthcare Software | User & Developer Documentation | Markdown | GitHub | Structured Authoring | Madcap Flare | DITA XML| Articulate Rise 360 | AI-driven Content Authoring | 
 
 ## Professional Profile
 
